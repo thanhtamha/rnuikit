@@ -133,25 +133,10 @@ export const UIs = () => {
 					backgroundColor: colors.foreground,
 				}}
 			>
-				UI Part
+				Buttons
 			</Text>
 
 			<VStack align='center' style={{ padding: 10 }}>
-				<Button title='Droplist' onPress={() => setDroplistOpen(true)} />
-
-				<Droplist
-					visible={droplistOpen}
-					onClose={() => setDroplistOpen(false)}
-					height={350}
-					dragable={Platform.OS === 'web'}
-					style={{}}
-				>
-					<Text style={{ color: colors.text }}>
-						Droplist Content - Draggable on {Platform.OS.toLocaleUpperCase()} -{' '}
-						{Platform.OS === 'web' ? 'Yes' : 'No'}
-					</Text>
-				</Droplist>
-
 				<Button
 					title='Primary'
 					onPress={() => {}}
@@ -188,17 +173,24 @@ export const UIs = () => {
 				/>
 			</VStack>
 
+			<Text
+				style={{
+					padding: 10,
+					marginVertical: 20,
+					color: colors.text,
+					borderRadius: 4,
+					backgroundColor: colors.foreground,
+				}}
+			>
+				Switch
+			</Text>
+
 			<VStack
 				gap={5}
 				align='stretch'
 				justify='center'
 				style={{ padding: 10, alignItems: 'center' }}
 			>
-				<Text style={{ color: colors.text }}>
-					Outline stlye - ButtonGroup, Dropdown
-				</Text>
-				<Switch value={isOutline} onChange={setOutline} disabled={false} />
-
 				<Text style={{ color: colors.text }}>
 					Theme - {theme === 'dark' ? 'Dark' : 'Light'}
 				</Text>
@@ -207,6 +199,11 @@ export const UIs = () => {
 					onChange={toggleTheme}
 					disabled={false}
 				/>
+
+				<Text style={{ color: colors.text }}>
+					Outline stlye - ButtonGroup, Dropdown
+				</Text>
+				<Switch value={isOutline} onChange={setOutline} disabled={false} />
 			</VStack>
 
 			<ButtonGroup
@@ -398,7 +395,7 @@ export const UIs = () => {
 					backgroundColor: colors.foreground,
 				}}
 			>
-				Grid Layout
+				Grid Layout (mobile: 1, tablet: 3, desktop: 4)
 			</Text>
 
 			<GridLayout
@@ -408,7 +405,6 @@ export const UIs = () => {
 			>
 				<View
 					style={{
-						flex: 1,
 						alignItems: 'center',
 						backgroundColor: 'lightgray',
 					}}
@@ -417,7 +413,6 @@ export const UIs = () => {
 				</View>
 				<View
 					style={{
-						flex: 1,
 						alignItems: 'center',
 						backgroundColor: 'skyblue',
 					}}
@@ -426,7 +421,6 @@ export const UIs = () => {
 				</View>
 				<View
 					style={{
-						flex: 1,
 						alignItems: 'center',
 						backgroundColor: 'lightgray',
 					}}
@@ -435,7 +429,6 @@ export const UIs = () => {
 				</View>
 				<View
 					style={{
-						flex: 1,
 						alignItems: 'center',
 						backgroundColor: 'skyblue',
 					}}
@@ -464,7 +457,7 @@ export const UIs = () => {
 			</HStack>
 
 			<Link
-				text={"Don't have account yet ?"}
+				text={"Link component"}
 				onPress={() => {}}
 				style={{ marginVertical: 5 }}
 				disabled={false}
@@ -578,6 +571,21 @@ export const UIs = () => {
 				>
 					<Text style={{ color: colors.text_primary }}>Touchable View</Text>
 				</Touchable>
+				
+				<Button title='Droplist' onPress={() => setDroplistOpen(true)} />
+
+				<Droplist
+					visible={droplistOpen}
+					onClose={() => setDroplistOpen(false)}
+					height={350}
+					dragable={Platform.OS === 'web'}
+					style={{}}
+				>
+					<Text style={{ color: colors.text }}>
+						Droplist Content - Draggable on {Platform.OS.toLocaleUpperCase()} -{' '}
+						{Platform.OS === 'web' ? 'Yes' : 'No'}
+					</Text>
+				</Droplist>
 			</View>
 		</Fragment>
 	);
