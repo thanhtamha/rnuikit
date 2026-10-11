@@ -2,11 +2,19 @@ This is a new [**React Native**](https://reactnative.dev) project, bootstrapped 
 
 # Getting Started
 
-npm run clean-install
-npm run web
-npm run build-web
+For React Native Mobile, as usual setup.
+For React Native Web, do follow as below.
 
-For Mobile, React Native as usual setup
+```sh
+# Using npm
+npm run clean-install
+
+# Run in development
+npm run web
+
+# Build release
+npm run build-web
+```
 
 > **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
 
