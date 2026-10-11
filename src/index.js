@@ -3,12 +3,12 @@ import './index.css';
 import App from './App';
 
 // Method 1
-import {AppRegistry} from 'react-native';
-import {name as appName} from '../app.json';
+import { AppRegistry } from 'react-native';
+import { name as appName } from '../app.json';
 
 AppRegistry.registerComponent(appName, () => App);
 AppRegistry.runApplication(appName, {
-  rootTag: document.getElementById('root'),
+	rootTag: document.getElementById('root'),
 });
 
 // Method 2

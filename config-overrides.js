@@ -7,18 +7,21 @@ const { presets, plugins } = require(`${appDirectory}/babel.config.js`);
 
 const rnweb = [
 	'react-native-web',
-    '@babel/plugin-transform-export-namespace-from',
-    ['module-resolver', {
-      alias: {
-        '^react-native$': 'react-native-web',
-      },
-    }],
+	'@babel/plugin-transform-export-namespace-from',
+	[
+		'module-resolver',
+		{
+			alias: {
+				'^react-native$': 'react-native-web',
+			},
+		},
+	],
 ];
 
 const compileNodeModules = [
 	// React-Native package that needs Babel compiling
 	'react-native-vector-icons',
-].map((moduleName) => path.resolve(appDirectory, `node_modules/${moduleName}`));
+].map(moduleName => path.resolve(appDirectory, `node_modules/${moduleName}`));
 
 // Webpack compile JavaScript packages.
 const babelLoaderConfiguration = {
@@ -55,9 +58,9 @@ module.exports = function override(config, env) {
 		config.devtool = false;
 	}
 
-	// Allow imports outside of src/ 
+	// Allow imports outside of src/
 	config.resolve.plugins = config.resolve.plugins.filter(
-		(plugin) => !(plugin instanceof ModuleScopePlugin)
+		plugin => !(plugin instanceof ModuleScopePlugin),
 	);
 
 	// Ensure tree-shaking works
@@ -66,13 +69,13 @@ module.exports = function override(config, env) {
 		usedExports: true,
 		sideEffects: false,
 	};
-	
+
 	// Resolve React Native libraries
 	config.resolve.alias = {
 		...config.resolve.alias,
 		'react-native$': 'react-native-web',
 	};
-	
+
 	config.module.rules = [
 		...config.module.rules,
 		babelLoaderConfiguration,

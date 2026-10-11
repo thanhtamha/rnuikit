@@ -50,7 +50,6 @@ import {
 
 // UIKit - END
 
-
 import { Icon } from '..';
 // Libs - END
 
@@ -112,7 +111,7 @@ export const UIs = () => {
 
 	// <StatusBar
 	// 	hidden={false}
-	// 	backgroundColor={colors.foreground}
+	// 	backgroundColor='transparent'
 	// 	translucent={Platform.OS === 'android'}
 	// 	barStyle={darkTheme ? 'dark-content' : 'light-content'}
 	// 	/>
@@ -457,7 +456,7 @@ export const UIs = () => {
 			</HStack>
 
 			<Link
-				text={"Link component"}
+				text={'Link component'}
 				onPress={() => {}}
 				style={{ marginVertical: 5 }}
 				disabled={false}
@@ -571,7 +570,7 @@ export const UIs = () => {
 				>
 					<Text style={{ color: colors.text_primary }}>Touchable View</Text>
 				</Touchable>
-				
+
 				<Button title='Droplist' onPress={() => setDroplistOpen(true)} />
 
 				<Droplist

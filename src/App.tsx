@@ -1,10 +1,7 @@
 import React, { useEffect } from 'react';
 import { Platform } from 'react-native';
 
-import {
-	SafeAreaProvider,
-	initialWindowMetrics,
-} from 'react-native-safe-area-context';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
 
 import { UIKitProvider, lightUI, darkUI } from './components';
 import { Components } from './components/demo';
@@ -50,7 +47,7 @@ export default function App(): React.JSX.Element {
 	};
 
 	return (
-		<SafeAreaProvider initialMetrics={initialWindowMetrics}>
+		<SafeAreaProvider>
 			<UIKitProvider configs={options} appColors={appColors}>
 				<Components />
 				{/* <AppNavigator /> */}

@@ -38,9 +38,9 @@ export const Components = () => {
 		<Fragment>
 			<Header
 				title='Header'
-				textAlign='left'
-				style={{ backgroundColor: colors.primary }}
-				textStyle={{ padding: 10, color: colors.text_primary }}
+				textAlign={'center'}
+				style={{ backgroundColor: colors.primary, opacity: 0.9 }}
+				textStyle={{ color: colors.text_primary }}
 				viewLeft={
 					<View style={{ flexDirection: 'row', gap: 10 }}>
 						<Icon name='notes' size={24} color={colors.text_primary} />
@@ -64,6 +64,7 @@ export const Components = () => {
 					backgroundColor: colors.background,
 					paddingHorizontal: 10,
 					paddingBottom: 100,
+					paddingTop: 60,
 				}}
 			>
 				<Text
