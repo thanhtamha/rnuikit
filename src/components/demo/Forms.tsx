@@ -96,6 +96,8 @@ export const Forms = () => {
 		});
 	};
 
+	const [showPassword, setShowPassword] = useState(false);
+
 	const [isChecked, setChecked] = useState(false);
 	const [display, setDisplay] = useState(false);
 
@@ -257,6 +259,14 @@ export const Forms = () => {
 				iconLeft={<Icon name='lock' />}
 				style={{}}
 				secureTextEntry
+				showPassword={showPassword}
+				iconRight={
+					<Icon
+						name='visibility'
+						color={colors.primary}
+						onPress={() => setShowPassword(!showPassword)}
+					/>
+				}
 				placeholder='Your password'
 			/>
 

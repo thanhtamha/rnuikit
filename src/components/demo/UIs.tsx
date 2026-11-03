@@ -327,7 +327,10 @@ export const UIs = () => {
 					onSortPress={column => {
 						console.log('Sorted :', column);
 					}}
-					iconSort={<Icon name={'sort'} color='white' size={18} />}
+					// iconSort={<Icon name={'sort'} color={colors.text_primary} size={18} />}
+					iconSort={<Icon name={'unfold-more'} color={colors.text_primary} />}
+					// iconSort={<Icon name={'height'} color={colors.text_primary} />}
+					// iconSort={<Icon name={'expand-more'} color={colors.text_primary} />}
 					tableStyle={{ marginTop: 10 }}
 					headerStyle={{}}
 					textStyle={{}}
