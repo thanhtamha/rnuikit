@@ -262,8 +262,8 @@ export const Forms = () => {
 				showPassword={showPassword}
 				iconRight={
 					<Icon
-						name='visibility'
 						color={colors.primary}
+						name={showPassword ? 'visibility-off' : 'visibility'}
 						onPress={() => setShowPassword(!showPassword)}
 					/>
 				}

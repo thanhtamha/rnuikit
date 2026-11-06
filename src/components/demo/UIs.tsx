@@ -170,6 +170,19 @@ export const UIs = () => {
 					}}
 					textStyle={{ color: colors.primary }}
 				/>
+				<Button
+					title='Back'
+					onPress={() => {}}
+					iconLeft={<Icon name={'chevron-left'} color={colors.primary} />}
+					style={{
+						borderWidth: 1,
+						borderRadius: 50,
+						borderColor: colors.primary,
+						backgroundColor: colors.transparent,
+						alignSelf: 'flex-start',
+					}}
+					textStyle={{ color: colors.primary }}
+				/>
 			</VStack>
 
 			<Text
