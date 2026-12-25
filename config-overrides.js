@@ -7,7 +7,7 @@ const { presets, plugins } = require(`${appDirectory}/babel.config.js`);
 
 const rnweb = [
 	'react-native-web',
-	'@babel/plugin-transform-export-namespace-from',
+	// '@babel/plugin-transform-export-namespace-from',
 	[
 		'module-resolver',
 		{

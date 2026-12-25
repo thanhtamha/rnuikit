@@ -40,18 +40,18 @@ export const Components = () => {
 				title='Header'
 				textAlign={'center'}
 				style={{ backgroundColor: colors.primary, opacity: 0.9 }}
-				textStyle={{ color: colors.text_primary }}
+				textStyle={{ color: colors.textPrimary }}
 				viewLeft={
 					<View style={{ flexDirection: 'row', gap: 10 }}>
-						<Icon name='notes' size={24} color={colors.text_primary} />
-						<Icon name='mail' size={24} color={colors.text_primary} />
+						<Icon name='notes' size={24} color={colors.textPrimary} />
+						<Icon name='mail' size={24} color={colors.textPrimary} />
 					</View>
 				}
 				viewRight={
 					<View style={{ flexDirection: 'row', gap: 10 }}>
-						<Icon name='person' size={22} color={colors.text_primary} />
-						<Icon name='notifications' size={22} color={colors.text_primary} />
-						<Icon name='logout' size={22} color={colors.text_primary} />
+						<Icon name='person' size={22} color={colors.textPrimary} />
+						<Icon name='notifications' size={22} color={colors.textPrimary} />
+						<Icon name='logout' size={22} color={colors.textPrimary} />
 					</View>
 				}
 				elevated={false}
@@ -90,7 +90,7 @@ export const Components = () => {
 				<ButtonGroup
 					options={btnOptions}
 					selected={selectedView}
-					onSelect={setSelectedView}
+					onSelect={code => setSelectedView(code)}
 					disabled={false}
 					outline={true}
 					style={{ marginBottom: 10 }}
@@ -122,8 +122,8 @@ export const Components = () => {
 				// message='This is a toast message!'
 				message={
 					<HStack style={{ justifyContent: 'space-between' }}>
-						<Text style={{ color: colors.text_primary }}>HStack Left</Text>
-						<Text style={{ color: colors.text_primary }}>HStack Right</Text>
+						<Text style={{ color: colors.textPrimary }}>HStack Left</Text>
+						<Text style={{ color: colors.textPrimary }}>HStack Right</Text>
 					</HStack>
 				}
 				onHide={() => setShowToast(false)}

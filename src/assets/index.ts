@@ -1,4 +1,5 @@
 export const Images = {
+	loader: require('./images/loader.gif'),
 	ImgNotFound: require('./images/ImgNotFound.png'),
 };
 

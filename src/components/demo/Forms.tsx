@@ -212,7 +212,7 @@ export const Forms = () => {
 				required={true}
 				error='Invalid'
 				selectedValue={choose}
-				onSelect={setChoose}
+				onSelect={cd => setChoose(cd)}
 				options={[
 					{ cd: 'option1', dscp: 'Option 1' },
 					{ cd: 'option2', dscp: 'Option 2' },
@@ -228,7 +228,7 @@ export const Forms = () => {
 			<ButtonGroup
 				options={styleOption}
 				selected={styleType}
-				onSelect={setStyleType}
+				onSelect={code => setStyleType(code)}
 				disabled={false}
 				outline={false}
 				style={{ marginBottom: 20 }}
@@ -299,7 +299,7 @@ export const Forms = () => {
 							style={{
 								fontSize: 15,
 								fontWeight: '500',
-								color: colors.text_primary,
+								color: colors.textPrimary,
 							}}
 						>
 							MYR
@@ -333,7 +333,7 @@ export const Forms = () => {
 					<Select
 						// error='This is required.'
 						selectedValue={selectedCurrency}
-						onSelect={setSelectedCurrency}
+						onSelect={cd => setSelectedCurrency(cd)}
 						options={[
 							{ cd: 'MYR', dscp: 'MYR' },
 							{ cd: 'SGD', dscp: 'SGD' },
@@ -379,14 +379,14 @@ export const Forms = () => {
 			<ButtonGroup
 				options={selectTypeOption}
 				selected={selectType}
-				onSelect={setSelectType}
+				onSelect={code => setSelectType(code)}
 				disabled={false}
 				outline={false}
 				style={{ marginBottom: 20 }}
 			/>
 
 			{/* <SelectView
-				label='Select view (child view inside i.e DatePicker)'
+				label='SelectView (child view inside i.e DatePicker)'
 				required={true}
 				// error='This is mandatory.'
 				selectedValue={selectedDate}
@@ -403,7 +403,7 @@ export const Forms = () => {
 			>
 				<DatePicker
 					selectedDate={selectedDate}
-					onSelect={setSelectedDate}
+					onSelect={value => setSelectedDate(value)}
 					dateFormat={dateFormat}
 					minDate='01-04-2026'
 					maxDate='01-04-2036'
@@ -415,7 +415,7 @@ export const Forms = () => {
 				required={false}
 				// error='This is mandatory.'
 				selectedValue={selected}
-				onSelect={setSelected}
+				onSelect={cd => setSelected(cd)}
 				options={[
 					{ cd: '1', dscp: 'Option 1' },
 					{ cd: '2', dscp: 'Option 2' },

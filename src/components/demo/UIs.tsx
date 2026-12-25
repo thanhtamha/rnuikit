@@ -80,12 +80,13 @@ export const UIs = () => {
 			),
 		},
 		{
-			title: 'Section 2',
+			title: 'Section 2 - Disabled',
 			content: (
 				<Text style={{ color: colors.text }}>
 					This is the content of Section 2.
 				</Text>
 			),
+			disabled: true,
 		},
 		{
 			title: 'Section 3',
@@ -166,7 +167,7 @@ export const UIs = () => {
 						borderWidth: 1,
 						borderRadius: 50,
 						borderColor: colors.primary,
-						backgroundColor: colors.transparent,
+						backgroundColor: 'transparent',
 					}}
 					textStyle={{ color: colors.primary }}
 				/>
@@ -178,7 +179,7 @@ export const UIs = () => {
 						borderWidth: 1,
 						borderRadius: 50,
 						borderColor: colors.primary,
-						backgroundColor: colors.transparent,
+						backgroundColor: 'transparent',
 						alignSelf: 'flex-start',
 					}}
 					textStyle={{ color: colors.primary }}
@@ -221,7 +222,7 @@ export const UIs = () => {
 			<ButtonGroup
 				options={btnOptions}
 				selected={selectedButton}
-				onSelect={setSelectedButton}
+				onSelect={code => setSelectedButton(code)}
 				disabled={false}
 				outline={isOutline}
 				style={{ marginBottom: 20 }}
@@ -241,7 +242,7 @@ export const UIs = () => {
 					{ cd: '1', dscp: 'Option 1' },
 					{ cd: '2', dscp: 'Option 2' },
 					{ cd: '3', dscp: 'Option 3' },
-				].map(item => (
+				].map((item, i) => (
 					<DropdownItem
 						key={item.cd}
 						onSelect={() => {
@@ -340,10 +341,10 @@ export const UIs = () => {
 					onSortPress={column => {
 						console.log('Sorted :', column);
 					}}
-					// iconSort={<Icon name={'sort'} color={colors.text_primary} size={18} />}
-					iconSort={<Icon name={'unfold-more'} color={colors.text_primary} />}
-					// iconSort={<Icon name={'height'} color={colors.text_primary} />}
-					// iconSort={<Icon name={'expand-more'} color={colors.text_primary} />}
+					// iconSort={<Icon name={'sort'} color={colors.textPrimary} size={18} />}
+					iconSort={<Icon name={'unfold-more'} color={colors.textPrimary} />}
+					// iconSort={<Icon name={'height'} color={colors.textPrimary} />}
+					// iconSort={<Icon name={'expand-more'} color={colors.textPrimary} />}
 					tableStyle={{ marginTop: 10 }}
 					headerStyle={{}}
 					textStyle={{}}
@@ -525,7 +526,7 @@ export const UIs = () => {
 				// height={64}
 				// thumbSize={56}
 				iconArrow={
-					<Icon size={30} name={'chevron-right'} color={colors.text_primary} />
+					<Icon size={30} name={'chevron-right'} color={colors.textPrimary} />
 				}
 				resetAfterComplete={false}
 				onComplete={() => {
@@ -538,7 +539,7 @@ export const UIs = () => {
 				tabs={[
 					{ key: 'home', label: 'Home', icon: <Icon name={'mail'} /> },
 					{ key: 'explore', label: 'Explore' },
-					{ key: 'profile', label: 'Profile' },
+					{ key: 'profile', label: 'Profile - disabled', disabled: true },
 					{ key: 'setting', label: 'Setting' },
 					{ key: 'news', label: 'News' },
 					{ key: 'progress', label: 'Progress' },
@@ -574,6 +575,7 @@ export const UIs = () => {
 
 				<Touchable
 					disabled={false}
+					animate={true}
 					onPress={() => {
 						console.log('Touchable View');
 					}}
@@ -584,7 +586,7 @@ export const UIs = () => {
 						backgroundColor: colors.primary,
 					}}
 				>
-					<Text style={{ color: colors.text_primary }}>Touchable View</Text>
+					<Text style={{ color: colors.textPrimary }}>Touchable View</Text>
 				</Touchable>
 
 				<Button title='Droplist' onPress={() => setDroplistOpen(true)} />

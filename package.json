@@ -32,7 +32,7 @@
 		"react-native-screens": "4.11.1",
 		"react-native-vector-icons": "^10.3.0",
 		"react-native-web": "^0.19.12",
-		"uikit": "file:src/assets/uikit-1.0.0.tgz"
+		"uikit": "file:src/assets/uikitEE-1.0.0.tgz"
 	},
 	"devDependencies": {
 		"@babel/core": "^7.25.2",
